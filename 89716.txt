@@ -459,4 +459,3 @@ Happy,http://srteamhls.gotvsports.com:41111/ynmiv1i5as4k1oue/index.m3u8
 FLIXKO,http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8jainsbq/index.m3u8
 IPPA,http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/v19a2133/index.m3u8
 麻豆传媒映画,http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/asdm3134/index.m3u8
-
