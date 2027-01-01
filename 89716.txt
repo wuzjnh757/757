@@ -11,6 +11,60 @@ extasy,http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 私人测试,#genre#
 Miami TV,https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
 Jenny Live,https://59ec5453559f0.streamlock.net/JennyLive/JennyLive/playlist.m3u8
+惊艳台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
+惊艳台,https://myds.momo.xx.kg/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts&p=bymoyu
+惊艳台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
+惊艳台,https://kds.livemoyu.dpdns.org/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts&p=bymoyu0517
+惊艳台,https://kds.livemoyu.dpdns.org/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts&p=bymoyu0517
+惊艳台,https://myds.momo.xx.kg/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts&p=bymoyu
+潘多拉完美台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+潘多拉完美台,https://kds.livemoyu.dpdns.org/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts&p=bymoyu0517
+潘多拉完美台,https://myds.momo.xx.kg/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts&p=bymoyu
+香蕉台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
+香蕉台,https://kds.livemoyu.dpdns.org/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts&p=bymoyu0517
+香蕉台,https://myds.momo.xx.kg/crtv.php?url=http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts&p=bymoyu
+Babestv,http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6172/manifest.m3u8
+PlayboyTV,http://69.75.125.118:80/0.ts
+PlayboyTV,http://69.75.125.119:80/0.ts
+Playboy LA,http://odfkcrzp.russtv.net/iptv/VZL5TK4EKTYM2DYT7B8V5PXT/12135/index.m3u8
+Playboy LA,http://38.65.175.116:8000/play/a09a/index.m3u8
+Playboy LA,http://187.245.231.226:8000/play/a0mv/index.m3u8
+Playboy LA,http://190.14.10.19:16000/play/a045/index.m3u8
+PlayboyPLUS,http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6242/manifest.m3u8
+俄色擂台,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6200/manifest.m3u8
+俄极限台,http://eb4b8dcf.kablakaka.ru/iptv/PXXFGKYYT6PCZA/11117/index.m3u8
+BCU Charm HD,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F3DBACKVCFEFDH/18053/index.m3u8
+KNHO18+,http://ef90a6cd.rossteleccom.net/iptv/2TBC4G2WWDG6RSUSN5SXSQEC/18075/index.m3u8
+KNHO18+,http://eb4b8dcf.kablakaka.ru/iptv/PXXFGKYYT6PCZA/18075/index.m3u8
+Japan HDV,http://odfkcrzp.russtv.net/iptv/VZL5TK4EKTYM2DYT7B8V5PXT/6225/index.m3u8
+HOT HD(美版),http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6275/manifest.m3u8
+HOT HD(美版),http://odfkcrzp.russtv.net/iptv/VZL5TK4EKTYM2DYT7B8V5PXT/6275/index.m3u8
+HotPleasure,http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6277/manifest.m3u8
+SEXY HOT,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6282/manifest.m3u8
+SuperOne,http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6298/manifest.m3u8
+Leo TV,http://odfkcrzp.russtv.net/iptv/VZL5TK4EKTYM2DYT7B8V5PXT/6272/index.m3u8
+VIXEN,http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6265/manifest.m3u8
+Sextury,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F3DBACKVCFEFDH/12205/index.m3u8
+CineMan ExExEx,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F3DBACKVCFEFDH/20089/index.m3u8
+CineMan ExExEx TWO,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F3DBACKVCFEFDH/20090/index.m3u8
+EroxHD,http://d029dcec.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/6296/manifest.m3u8
+eXXXotica HD,http://88b9da48.kazmazpaz.ru/iptv/GPD2N3AEEZZ9XT/9346/manifest.m3u8
+Extasy,http://88b9da48.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/5014/manifest.m3u8
+Extasy,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6201/manifest.m3u8
+miamitv,https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
+METART,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6233/manifest.m3u8
+FEMJOY,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6212/manifest.m3u8
+Nubiles,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6238/manifest.m3u8
+Lesbea,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6227/manifest.m3u8
+SEXART,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6165/manifest.m3u8
+Dorcel TV,http://88b9da48.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/245/manifest.m3u8
+Private,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6245/manifest.m3u8
+Nuart,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KZS7B6N7U3WHHWLTDNAV7AZ5/31716/index.m3u8
+DORCELCLUB,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6197/manifest.m3u8
+ADULTTIME,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6166/manifest.m3u8
+XYPLUS,http://d029dcec.kazmazpaz.ru/iptv/GKTT8YW6E9SFM2/6288/manifest.m3u8
+HD中字,https://ckzy3.com/20260509/4wHDcVOV/index.m3u8
+HD最佳,https://v14.wsyzym3u8.com/202603/08/bbzLyawUJE27/video/index.m3u8
 
 AD5,#genre#
 XXXP  18EIGHTEEN.COM,http://mains.services:2086/live/wisam123/53LzhE1g6e/126297.ts
